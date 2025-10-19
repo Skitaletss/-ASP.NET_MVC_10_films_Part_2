@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dima\\source\\repos\\-ASP.NET_MVC_10_films_Part_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F56EA4-5C0B-4CEF-B115-B53092CA5CE4}|MovieCatalog\\MovieCatalog.csproj|c:\\users\\dima\\source\\repos\\-asp.net_mvc_10_films_part_2\\moviecatalog\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{C2F56EA4-5C0B-4CEF-B115-B53092CA5CE4}|MovieCatalog\\MovieCatalog.csproj|solutionrelative:moviecatalog\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Dima\\source\\repos\\-ASP.NET_MVC_10_films_Part_2\\MovieCatalog\\.gitignore",
+              "RelativeDocumentMoniker": "MovieCatalog\\.gitignore",
+              "ToolTip": "C:\\Users\\Dima\\source\\repos\\-ASP.NET_MVC_10_films_Part_2\\MovieCatalog\\.gitignore",
+              "RelativeToolTip": "MovieCatalog\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-19T16:51:41.273Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

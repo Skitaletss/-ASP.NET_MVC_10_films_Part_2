@@ -1,0 +1,81 @@
+﻿@model MovieCatalog.Models.Movie
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; min-height: 100vh; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .back-btn { display: inline-block; background: white; color: #667eea; padding: 10px 20px; text-decoration: none; border-radius: 8px; font-weight: bold; margin-bottom: 20px; transition: 0.3s; }
+        .back-btn:hover { background: #f3f4f6; transform: translateX(-5px); }
+        .movie-details { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+        .movie-header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 30px; color: white; text-align: center; }
+        .movie-header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .movie-year-badge { display: inline-block; background: rgba(255,255,255,0.2); padding: 8px 20px; border-radius: 20px; font-size: 1.1em; }
+        .movie-body { display: grid; grid-template-columns: 400px 1fr; gap: 30px; padding: 30px; }
+        .movie-poster-section img { width: 100%; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .movie-info-section { padding: 20px; }
+        .info-row { margin-bottom: 25px; padding-bottom: 20px; border-bottom: 2px solid #e5e7eb; }
+        .info-row:last-child { border-bottom: none; }
+        .info-label { font-weight: bold; color: #667eea; font-size: 1.1em; margin-bottom: 8px; display: block; }
+        .info-value { color: #374151; font-size: 1.1em; line-height: 1.6; }
+        .movie-actions { display: flex; gap: 15px; margin-top: 30px; padding-top: 30px; border-top: 2px solid #e5e7eb; }
+        .btn { display: inline-block; padding: 12px 30px; text-decoration: none; border-radius: 8px; font-weight: bold; transition: 0.3s; text-align: center; }
+        .btn-edit { background: #f59e0b; color: white; }
+        .btn-edit:hover { background: #d97706; }
+        .btn-delete { background: #ef4444; color: white; }
+        .btn-delete:hover { background: #dc2626; }
+        @@media (max-width: 768px) {
+            .movie-body { grid-template-columns: 1fr; }
+            .movie-header h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="@Url.Action("Index", "Home")" class="back-btn">⬅️ Назад до списку</a>
+
+        <div class="movie-details">
+            <div class="movie-header">
+                <h1>@Model.Title</h1>
+                <span class="movie-year-badge">📅 @Model.Year</span>
+            </div>
+
+            <div class="movie-body">
+                <div class="movie-poster-section">
+                    <img src="@Model.PosterUrl" alt="@Model.Title" onerror="this.src='/images/movies/default.jpg'">
+                </div>
+
+                <div class="movie-info-section">
+                    <div class="info-row">
+                        <span class="info-label">🎬 Режисер</span>
+                        <span class="info-value">@Model.Director</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">🎭 Жанр</span>
+                        <span class="info-value">@Model.Genre</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">📖 Опис</span>
+                        <p class="info-value">@Model.Description</p>
+                    </div>
+
+                    <div class="movie-actions">
+                        <a href="@Url.Action("Edit", "Home", new { id = Model.Id })" class="btn btn-edit">✏️ Редагувати</a>
+                        <a href="@Url.Action("Delete", "Home", new { id = Model.Id })" class="btn btn-delete">🗑️ Видалити</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
